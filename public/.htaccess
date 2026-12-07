@@ -1,0 +1,19 @@
+Options -Indexes
+
+# Sprečava direktan pristup upload folderu (bez PHP izvršavanja)
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+    <If "%{REQUEST_URI} =~ m#/uploads/#">
+        Require all denied
+    </If>
+</FilesMatch>
+
+# Prečišćeni URL-ovi — sve šalje na index.php
+RewriteEngine On
+RewriteBase /blog-portal/public/
+
+# Propusti stvarne fajlove i foldere (css, js, slike...)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Sve ostalo → index.php
+RewriteRule ^ index.php [QSA,L]

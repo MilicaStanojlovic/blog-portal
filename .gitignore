@@ -1,0 +1,19 @@
+# Konfiguracija sa lozinkama — NIKAD na GitHub
+config/config.php
+
+# Upload-ovani fajlovi
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Seed skripte (jednokratne, ne idu na repo)
+public/seed*.php
+
+# PHP logovi
+*.log
+error_log
+
+# IDE/OS fajlovi
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
