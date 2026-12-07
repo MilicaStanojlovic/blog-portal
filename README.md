@@ -51,13 +51,14 @@ Primer `EXPLAIN` upita za pretragu:
 EXPLAIN SELECT * FROM articles WHERE MATCH(title, body) AGAINST('php' IN BOOLEAN MODE);
 ```
 
-## TODO lista
+## Funkcionalnosti
 
-- [ ] Registracija i prijava korisnika
-- [ ] Admin CRUD za članke
-- [ ] Admin CRUD za kategorije i tagove
-- [ ] Moderacija komentara
-- [ ] Upload slika
-- [ ] EXPLAIN analiza u README-ju
-- [ ] Screenshot-ovi
+- Lista članaka sa paginacijom i filterom po kategoriji
+- Pretraga (MySQL FULLTEXT)
+- Stranica članka sa komentarima
+- Registracija i prijava korisnika (Bcrypt, CSRF zaštita)
+- **Admin panel** — CRUD za članke, kategorije i tagove
+- Upload naslovne slike (JPG/PNG/WebP, max 2 MB)
+- Moderacija komentara (sakrij / prikaži / obriši)
+- Slug generacija sa srpskim transliteracijom
 
