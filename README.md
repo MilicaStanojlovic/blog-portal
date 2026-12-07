@@ -61,5 +61,3 @@ EXPLAIN SELECT * FROM articles WHERE MATCH(title, body) AGAINST('php' IN BOOLEAN
 - [ ] EXPLAIN analiza u README-ju
 - [ ] Screenshot-ovi
 
----
-*Projekat je napravljen za portfolio / praksa prijava.*
